@@ -11,8 +11,8 @@
 
 ## 1. Identitas Mahasiswa
 
-- **Nama:** [NAMA TEMAN]
-- **NIM:** [NIM TEMAN]
+- **Nama:** SULTAN KRISHNA NUGRAHA
+- **NIM:** 240605110096
 - **Kelas:** Mobile Programming Practikum C
 
 ---
